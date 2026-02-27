@@ -1,7 +1,7 @@
 {
   "name": "Mock RAM Monitor",
   "description": "Displays a simulated RAM usage indicator in the top bar. Useful for demos, presentations, or just for fun. Values fluctuate realistically and the label changes colour based on usage level.",
-  "uuid": "mock-ram-monitor@extensions.gnome.org",
+  "uuid": "mock-ram-monitor@himalf.github.io",
   "shell-version": ["42", "43", "44", "45", "46"],
   "version": 1,
   "url": "https://github.com/himalf/mock-ram-monitor"
